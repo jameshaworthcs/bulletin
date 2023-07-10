@@ -1,0 +1,154 @@
+<!-- table.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log - Richard Hale Bulletin</title>
+  <style>
+    /* Select the table element */
+    #data-table {
+      /* Add a border around the table */
+      border: 1px solid black;
+      /* Add some space between the table and other elements */
+      margin: 10px;
+    }
+  
+    /* Select the table cells */
+    #data-table td {
+      /* Add a border around each cell */
+      border: 1px solid black;
+      /* Add some padding inside each cell */
+      padding: 5px;
+    }
+  </style>
+<style>
+    body {
+      margin: 0;
+      font-size: 28px;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color:white;
+    }
+    
+    .header {
+      background-color: #f1f1f1;
+      padding: 30px;
+      text-align: center;
+    }
+    
+    #navbar {
+      overflow: hidden;
+      background-color: #38444d;
+    }
+    
+    #navbar a {
+      float: left;
+      display: block;
+      color: #f2f2f2;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+      font-size: 17px;
+    }
+    
+    #navbar a:hover {
+      background-color: #ddd;
+      color: black;
+    }
+    
+    #navbar a.active {
+      background-color: #04AA6D;
+      color: white;
+    }
+    
+    .content {
+      padding: 16px;
+    }
+    
+    .sticky {
+      position: fixed;
+      top: 0;
+      width: 100%;
+    }
+    
+    .sticky + .content {
+      padding-top: 60px;
+    }
+    .btn-link {
+        border: none;
+        outline: none;
+        background: none;
+        cursor: pointer;
+        float: left;
+        display: block;
+        color: #f2f2f2;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+    }
+    .bulletin-text-container {
+        display: block;
+        margin-top: 1%;
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+    }
+    </style>
+    </head>
+    <body>
+      <form style="display: none" action="/logout" method="POST">
+        <button type="submit" id="button_to_link"> </button>
+      </form>
+    <div id="navbar">
+      <a href="https://bulletin.richardhale.co.uk">Bulletin</a>
+      <a href="https://bulletin.richardhale.co.uk/teacher/publish">Edit</a>
+      <a href="https://bulletin.richardhale.co.uk/teacher/week-number">Week</a>
+      <a class="active" href="https://bulletin.richardhale.co.uk/admin/log">Log</a>
+      <a href="https://bulletin.richardhale.co.uk/privacy-policy">Privacy Policy</a>
+      <label class="btn-link" for="button_to_link">Logout</label>
+    </div>
+    <p><small>Admin <%= name %> with email <%= email %> is accessing the log.<br><br>Senstive data may be visible on this page, please treat data with caution.</small></p>
+  <!-- Create an empty table ready to show logs -->
+  <table id="data-table">
+    <thead>
+      <tr>
+        <th>Timestamp</th>
+        <th>Email</th>
+        <th>Name</th>
+        <th>IP</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="table-body">
+      <!-- Data will be appended here -->
+    </tbody>
+  </table>
+
+  <!-- Include jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Script to fetch and display data -->
+  <script>
+    // Fetch data from the bulletin server
+    $.get ('/logdata', function (data) {
+      // Get the table body element
+      var tableBody = $('#table-body');
+      // Loop through the data array
+      data.forEach (function (row) {
+        // Create a new table row element
+        var tr = $('<tr></tr>');
+        // Append table cells with log rows
+        tr.append ($('<td></td>').text (row.timestamp));
+        tr.append ($('<td></td>').text (row.email));
+        tr.append ($('<td></td>').text (row.name));
+        tr.append ($('<td></td>').text (row.ip));
+        tr.append ($('<td></td>').text (row.action));
+        // Append the table row to the table body
+        tableBody.append (tr);
+      });
+    });
+  </script>
+</body>
+</html>

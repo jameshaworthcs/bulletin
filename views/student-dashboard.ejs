@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<!-- Developed by James Haworth edu@realjamesh.co.uk -->
+<head>
+    <%- include('header') %>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richard Hale Bulletin</title>
+    <meta name="description" content="View today's bulletin for Richard Hale Sixth Form">
+    <style>
+        body {
+          margin: 0;
+          font-size: 17px;
+          font-family: Arial, Helvetica, sans-serif;
+          background-color:white;
+        }
+        
+        .header {
+          background-color: #f1f1f1;
+          padding: 30px;
+          text-align: center;
+        }
+        
+        #navbar {
+          overflow: hidden;
+          background-color: #38444d;
+        }
+        
+        #navbar a {
+          float: left;
+          display: block;
+          color: #f2f2f2;
+          text-align: center;
+          padding: 14px 16px;
+          text-decoration: none;
+          font-size: 17px;
+        }
+        
+        #navbar a:hover {
+          background-color: #ddd;
+          color: black;
+        }
+        
+        #navbar a.active {
+          background-color: #04AA6D;
+          color: white;
+        }
+        .week-number {
+          text-align: right;
+          padding-right: 10px;
+          margin-block-start: 14px;
+          margin-block-end: 1px;
+          font-size: 17px;
+          color: #f2f2f2;
+        }
+        .avatar-image {
+          text-align: right; 
+          float: right;
+          width: 35px;
+          border-radius: 50%;
+          margin-left: 12px;
+          margin-right: 10px;
+          margin-top: 6px;
+        }
+        .content {
+          padding: 16px;
+        }
+        
+        .sticky {
+          position: fixed;
+          top: 0;
+          width: 100%;
+        }
+        
+        .sticky + .content {
+          padding-top: 60px;
+        }
+        .btn-link {
+            border: none;
+            outline: none;
+            background: none;
+            cursor: pointer;
+            float: left;
+            display: block;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .bulletin-text-container {
+            display: block;
+            margin-top: 0.3%;
+            margin-left: auto;
+            margin-right: auto;
+            width: 80%;
+        }
+        @media (max-width: 1000px) {
+            .bulletin-text-container {
+                display: block;
+                margin-top: 0.3%;
+                margin-left: auto;
+                margin-right: auto;
+                width: 95%;
+            }
+        }
+        .feedbacknotice {
+          display: block;
+          margin-top: 1%;
+          margin-left: auto;
+          margin-right: auto;
+          padding: 5px;
+          background: #04AA6D;
+          color: white;
+          font-size: 24px;
+          font-family: Arial, Helvetica, sans-serif;
+          width: 80%;
+        }
+        .privacy-link {
+            color: #1783fe;
+            background-color: transparent;
+            text-decoration: none;
+        }
+        .feedback-link {
+            color: #1525fa;
+            background-color: transparent;
+            text-decoration: none;
+        }
+        @media (prefers-color-scheme: dark) {
+          html {
+            --text-color-normal: #0a244d;
+            --text-color-light: #8cabd9;
+            background-color: #0D1117;
+            color: #C9D1D9;
+          }
+          body {
+            margin: 0;
+            font-size: 17px;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0D1117;
+            color: #C9D1D9;
+
+          }
+          .privacy-link {
+            color: #58A6FF;
+            background-color: transparent;
+            text-decoration: none;
+          }
+          .feedback-link {
+            color: #1783fe;
+            background-color: transparent;
+            text-decoration: none;
+          }
+        }
+        </style>
+        </head>
+        <body>
+          <form style="display: none" action="/logout" method="POST">
+            <button type="submit" id="button_to_link"> </button>
+          </form>
+        <div id="navbar">
+        <a class="active" href="/">Bulletin</a>
+        <!-- <a href="/privacy-policy">Privacy Policy</a> -->
+        <label class="btn-link" for="button_to_link">Logout</label>
+        <a style="all:initial;" href="/student/settings"><img class="avatar-image" src="<%= avatar %>" alt=""/></a><p class="week-number">Week <%- weeknumber %></p>
+        <!-- <a href="/">
+          <img class="week-number" alt="refresh bulletin" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjxzdmcKICAgaGVpZ2h0PSI0OCIKICAgdmlld0JveD0iMCA5NiA5NjAgOTYwIgogICB3aWR0aD0iNDgiCiAgIHZlcnNpb249IjEuMSIKICAgaWQ9InN2ZzEyIgogICB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgIHhtbG5zOnN2Zz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzCiAgICAgaWQ9ImRlZnMxNiIgLz4KICA8cGF0aAogICAgIGQ9Ik0xNjguMTMgOTA0LjQ3OXYtNjYuMjE4aDExNS44NjlsLTkuMzQ3LTguMDQzcS02NC41NjUtNTMuODI3LTk0Ljk3OS0xMTQuNjc0UTE0OS4yNiA2NTQuNjk2IDE0OS4yNiA1NzlxMC0xMTIuNzgzIDY5LjI4My0yMDEuMjQgNjkuMjgzLTg4LjQ1NiAxNzkuMTk3LTExOC43NjF2ODEuMjE5cS03NS41NjYgMjUuNjA4LTEyMi4xMzEgOTEuOTc4UTIyOS4wNDQgNDk4LjU2NSAyMjkuMDQ0IDU3OXEwIDYwLjczOSAyMi42NTIgMTA1LjI2MSAyMi42NTIgNDQuNTIxIDYxLjUyMiA3Ny4zOTFsMjYuNjA4IDE3LjYwOFY2NjZoNjYuMjE4djIzOC40NzlIMTY4LjEzWm0zOTUuMTMtMTAuNDc4di04Mi4yMTlxNzYuNTY2LTI1LjYwOCAxMjIuMTMxLTkxLjk3OFE3MzAuOTU2IDY1My40MzUgNzMwLjk1NiA1NzNxMC00NS43MzktMjIuOTM1LTkzLjI2MS0yMi45MzQtNDcuNTIxLTU4LjY3My04NC4zOTFsLTI1LjYwOS0yMi42MDhWNDg2aC02Ni43ODNWMjQ3LjUyMWgyMzguNDc5djY2LjIxOEg2NzguMDAxbDkuOTEyIDEwLjA0M3E2MS4xMzEgNTcuMTMxIDkxLjk3OSAxMjIuODI3UTgxMC43NCA1MTIuMzA0IDgxMC43NCA1NzNxMCAxMTIuNzgzLTY4Ljc4MyAyMDEuNzQtNjguNzgzIDg4Ljk1Ni0xNzguNjk3IDExOS4yNjFaIgogICAgIGlkPSJwYXRoMTAiCiAgICAgc3R5bGU9ImZpbGw6I2ZmZmZmZiIgLz4KPC9zdmc+Cg==" />
+        </a> -->
+        </div>
+        <!-- <div class="feedbacknotice">
+        <p>Feedback needed! Please fill out <a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLSec5hmOKwkFvnEJH-cVJCYeUz_6SFgcJT5MPH-Y0PQAaH98hQ/viewform">the Google Form</a>. Thank you!</p>
+        </div> -->
+        <div class="content">
+<div class="main">
+          <div class="bulletin-text-container" style="white-space: pre-line">
+          <!--<h4 class="form_title title">Sixth Form Bulletin</h4>-->
+          <p><b>Sixth Form Bulletin<br><br></b><%- noticedata %><br><br><small>Student <%= name %> is logged in.<!-- with email <%= email %>--><a class="privacy-link" href="/privacy-policy">  Privacy Policy</a></small> <br><br></p>
+        </div>
+     </div>
+</body>
+</html>

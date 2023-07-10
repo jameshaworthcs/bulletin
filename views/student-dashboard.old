@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<!-- Developed by James Haworth edu@realjamesh.co.uk -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richard Hale Bulletin</title>
+    <meta name="description" content="View today's bulletin for Richard Hale Sixth Form">
+    <link rel="shortcut icon" href="data:image/x-icon;base64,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" />
+    <meta charset="utf-8">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+    html {
+  filter: invert(100%) hue-rotate(180deg);
+}
+    *, *::after, *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+/* Generic */
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    background-color: #ecf0f3;
+    color: #414141;
+}
+/**/
+.main {
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    padding: 25px;
+    background-color: #ecf0f3;
+    box-shadow: 10px 10px 10px #d1d9e6, -10px -10px 10px #f9f9f9;
+    border-radius: 0px;
+    overflow: hidden;
+}
+/* @media (max-width: 1200px) {
+    .main {
+        transform: scale(0.7);
+   }
+}
+@media (max-width: 1000px) {
+    .main {
+        transform: scale(0.6);
+   }
+}
+@media (max-width: 800px) {
+    .main {
+        transform: scale(0.5);
+   }
+}
+@media (max-width: 600px) {
+    .main {
+        transform: scale(0.4);
+   }
+} */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    width: 600px;
+    height: 100%;
+    padding: 25px;
+    background-color: #ecf0f3;
+    transition: 1.25s;
+}
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+.form__icon {
+    object-fit: contain;
+    width: 30px;
+    margin: 0 5px;
+    opacity: 0.5;
+    transition: 0.15s;
+}
+.form__icon:hover {
+    opacity: 1;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.form__input {
+    width: 350px;
+    height: 40px;
+    margin: 4px 0;
+    padding-left: 25px;
+    font-size: 13px;
+    letter-spacing: 0.15px;
+    border: none;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ecf0f3;
+    transition: 0.25s ease;
+    border-radius: 8px;
+    box-shadow: inset 2px 2px 4px #d1d9e6, inset -2px -2px 4px #f9f9f9;
+}
+.form__input:focus {
+    box-shadow: inset 4px 4px 4px #d1d9e6, inset -4px -4px 4px #f9f9f9;
+}
+.form__span {
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+.form__link {
+    color: #181818;
+    font-size: 15px;
+    margin-top: 25px;
+    border-bottom: 1px solid #a0a5a8;
+    line-height: 2;
+}
+.title {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 3;
+    color: #181818;
+}
+.description {
+    font-size: 14px;
+    letter-spacing: 0.25px;
+    text-align: center;
+    line-height: 1.6;
+}
+.button {
+    width: 180px;
+    height: 50px;
+    border-radius: 25px;
+    margin-top: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.15px;
+    background-color: #4b70e2;
+    color: #f9f9f9;
+    box-shadow: 8px 8px 16px #d1d9e6, -8px -8px 16px #f9f9f9;
+    border: none;
+    outline: none;
+}
+/**/
+.a-container {
+    /* display: none; */
+    z-index: 100;
+    left: calc(100% - 600px);
+}
+.b-container {
+    /* display: none; */
+    left: calc(100% - 600px);
+    z-index: 0;
+}
+.switch {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 400px;
+    padding: 50px;
+    z-index: 200;
+    transition: 1.25s;
+    background-color: #ecf0f3;
+    overflow: hidden;
+    box-shadow: 4px 4px 10px #d1d9e6, -4px -4px 10px #f9f9f9;
+}
+.switch__circle {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background-color: #ecf0f3;
+    box-shadow: inset 8px 8px 12px #d1d9e6, inset -8px -8px 12px #f9f9f9;
+    bottom: -60%;
+    left: -60%;
+    transition: 1.25s;
+}
+.switch__circle--t {
+    top: -30%;
+    left: 60%;
+    width: 300px;
+    height: 300px;
+}
+.switch__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    width: 400px;
+    padding: 50px 55px;
+    transition: 1.25s;
+}
+.switch__button {
+    cursor: pointer;
+}
+.switch__button:hover {
+    box-shadow: 6px 6px 10px #d1d9e6, -6px -6px 10px #f9f9f9;
+    transform: scale(0.985);
+    transition: 0.25s;
+}
+.switch__button:active, .switch__button:focus {
+    box-shadow: 2px 2px 6px #d1d9e6, -2px -2px 6px #f9f9f9;
+    transform: scale(0.97);
+    transition: 0.25s;
+}
+/**/
+.is-txr {
+    left: calc(100% - 400px);
+    transition: 1.25s;
+    transform-origin: left;
+}
+.is-txl {
+    left: 0;
+    transition: 1.25s;
+    transform-origin: right;
+}
+.is-z200 {
+    z-index: 200;
+    transition: 1.25s;
+}
+.is-hidden {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    transition: 1.25s;
+}
+.is-gx {
+    animation: is-gx 1.25s;
+}
+@keyframes is-gx {
+    0%, 10%, 100% {
+        width: 400px;
+   }
+    30%, 50% {
+        width: 500px;
+   }
+}
+.bulletin-main-footer {
+    position: absolute;
+    font-family: 'Montserrat';
+    font-size: 15px;
+    width: 100%;
+    bottom: 2%;
+    text-align: center;
+    font-display: swap;
+}
+a:link {
+    color: blue;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:visited {
+    color: blue;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:hover {
+    color: light blue;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+a:active {
+    color: green;
+    background-color: transparent;
+    text-decoration: underline;
+}        
+</style>
+</head>
+
+<body>
+<div class="main">
+          <h4 class="form_title title">Sixth Form Bulletin</h4>
+          <div style="white-space: pre-line">
+          <p><%= noticedata %><br><br>Student <%= name %> is logged in with email <%= email %><br><br></p>
+          </div>
+          <form action="/logout" method="POST">
+               <button type="submit"> Logout </button>
+         </form>
+     </div>
+</body>
+</html>
