@@ -40,8 +40,8 @@ passport.deserializeUser(function(obj, cb) {
 /*  Google AUTH  */
  
 const GoogleStrategy = require('passport-google-oauth').OAuth2Strategy;
-const GOOGLE_CLIENT_ID = '36188202983-a9tj6pf0oud5ghvfmuarfenvtktili51.apps.googleusercontent.com';
-const GOOGLE_CLIENT_SECRET = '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';
+const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID || 'REDACTED';
+const GOOGLE_CLIENT_SECRET = process.env.GOOGLE_CLIENT_SECRET || 'REDACTED';
 passport.use(new GoogleStrategy({
     clientID: GOOGLE_CLIENT_ID,
     clientSecret: GOOGLE_CLIENT_SECRET,

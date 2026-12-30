@@ -2,10 +2,10 @@
 var mysql      = require('mysql');
 var connection = mysql.createConnection({
 
-  host     : '127.0.0.1',
-  user     : 'checkout',
-  password : 'development',
-  database : 'bulletin'
+  host     : process.env.DB_HOST || '127.0.0.1',
+  user     : process.env.DB_USER || 'checkout',
+  password : process.env.DB_PASSWORD || '',
+  database : process.env.DB_NAME || 'bulletin'
 
 });
 connection.connect(function(err) {
